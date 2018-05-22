@@ -1,6 +1,7 @@
 Welcome to the ZCNavTabBar wiki!
 
 demo:
+```
 #import "ZCNavTabBarDemoViewController.h"
 #import "ZCNavTabBar.h"
 #import "ZCNavToolBar.h"
@@ -144,3 +145,4 @@ demo:
     self.view.backgroundColor = [UIColor yellowColor];
 }
 @end
+```
